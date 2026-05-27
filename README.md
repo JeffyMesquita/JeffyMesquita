@@ -1,67 +1,151 @@
-### :desktop_computer: Olá, seja bem vindo ao meu Github! :hugs:
+<div align="center">
 
-<h1 align="left">👋 Hola, I'm Jeferson Mesquita</h1>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=500&color=00F5FF&center=true&vCenter=true&width=700&lines=%7B+JeffyMesquita+%7D;Full+Stack+Developer;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+TypeScript)
 
-- 🌍 I'm based in **Bebedouro - São Paulo, Brazil**
-  
-- 🖥️ See my protfolio *<u><a href=https://jeffymesquita.dev/ target="_blank">Jeferson Mesquita</a></u>*
-  
-- ✉️ Contact Me At *<u><a href=mailto:je_2742@hotmail.com target="_blank">je_2742@hotmail.com</a></u>*
+<p>
+  <img src="https://img.shields.io/badge/📍_Bebedouro,_SP-Brasil-00f5ff?style=flat-square&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/✓_Open_to-Remote-3fb950?style=flat-square&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/🎓_Eng._Software-2024-c026d3?style=flat-square&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/💼_HeroSpark-atual-58a6ff?style=flat-square&labelColor=0d1117" />
+</p>
 
-- 🤝 I'm open to Collaborating on **New Challenfges**
-
-<div>
-  <a href="https://github.com/jeffymesquita">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jeffymesquita&show_icons=true&theme=react&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeffymesquita&layout=compact&langs_count=16&theme=react"/>
-</div>
-
-<br>
-
-
-<h2>Social</h2>
-<a href="https://www.github.com/jeffynesquita" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676730434/ease-prof/social/github-tile_gsrozh.svg" height="40" width="40" alt=github/>
-<a href="https://www.linkedin.com/in/jeffymesquita.dev" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676730564/ease-prof/social/linkedin-tile_jaz1sv.svg" height="40" width="40" alt=linkedin/>
-<a href="http://www.instagram.com/jeferson.mesquita" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676730747/ease-prof/social/instagram-icon_awmjo1.svg" height="40" width="40" alt=instagram/>
-<a href="https://discord.com/users/jeffymesquita" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676730718/ease-prof/social/discord-icon-svgrepo-com_wuyhta.svg" height="40" width="40" alt=discord/>
-
-<h2>Contact</h2>
-<a href="mailto:jefejefe274227@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="mailto:je_2742@hotmail.com"><img src="https://img.shields.io/badge/-Outlook-%23333?style=for-the-badge&logo=outlook&logoColor=white" target="_blank"></a>
-<a href="https://whatsa.me/5517991305254/?t=Ol%C3%A1%20Jeferson,%20Tudo%20bem?" target="_blank"><img src="https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a> 
-
-
-<h2>Skills</h2>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676609805/ease-prof/programming%20languages/javascript_zl26n3.svg" height="40" width="40" alt=Javascript/>
-<a href="https://www.typescriptlang.org/" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676609806/ease-prof/programming%20languages/typescript_yy0l4p.svg" height="40" width="40" alt=Typescript/>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676609810/ease-prof/others/html_lk2f50.svg" height="40" width="40" alt=HTML5/>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676609810/ease-prof/others/css_ebnigo.svg" height="40" width="40" alt=CSS3/>
-<a href="https://tailwindcss.com/" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676728764/ease-prof/programming%20languages/tailwindcss_ypanrz.svg" height="40" width="40" alt=TailwindCSS/>
-<a href="https://reactjs.org/" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676609814/ease-prof/frameworks/react_cbllza.svg" height="40" width="40" alt=React/>
-<a href="https://nextjs.org/docs" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676728805/ease-prof/programming%20languages/next-js_dx85pb.svg" height="40" width="40" alt=NextJs/>
-<a href="https://sass-lang.com/" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676728717/ease-prof/programming%20languages/sass-1_e2j4kh.svg" height="40" width="40" alt=Sass/>
-<a href="https://nodejs.org/en/" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676729013/ease-prof/programming%20languages/nodejs-icon_xl8kno.svg" height="40" width="40" alt=NodeJS/>
-<a href="https://expressjs.com/" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676729086/ease-prof/programming%20languages/icons8-express-js_j8xma8.svg" height="40" width="40" alt=Express/>
-<a href="https://www.mongodb.com/" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676729142/ease-prof/programming%20languages/mongodb-icon-1_j4gilp.svg" height="40" width="40" alt=MongoDB/>
-<a href="https://www.postgresql.org/" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676609816/ease-prof/databases/postgresql_jz4fc4.svg" height="40" width="40" alt=PostgreSQL/>
-<a href="https://www.figma.com/" target="_blank" ><img src="https://res.cloudinary.com/dreamlist/image/upload/v1676730196/ease-prof/programming%20languages/icons8-figma_ikwot6.svg" height="40" width="40" alt=Figma/>
-
-<h2>Badges</h2>
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=jeffymesquita&theme=react"/>
-
-<br>
-
-<div>   
-  
-  
-
-  ![Snake animation](https://github.com/jeffymesquita/jeffymesquita/blob/output/github-contribution-grid-snake.svg)
-
-  <img  src="https://github-profile-trophy.vercel.app/?username=jeffymesquita&label=Profile%20views&color=0e75b6&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=jeffymesquita&color=00f5ff&style=flat-square&label=visitors" />
 
 </div>
 
+---
 
+```typescript
+const jeferson = {
+  name:      "Jeferson Antonio Mesquita",
+  alias:     "JeffyMesquita",
+  role:      "Full Stack Developer",
+  location:  "Bebedouro, SP · Brazil 🌍",
+  stack:     ["React", "Next.js", "TypeScript", "Node.js", "React Native"],
+  currently: "Frontend Engineer @ HeroSpark",
+  education: "Pós-grad. Eng. Software · UNIFAFIBE SI",
+  passion:   "Transformar ideias em produtos reais",
+  available:  true,
+  portfolio: "https://jeffymesquita.dev",
+};
+```
 
+---
 
+## ⚡ Stack
 
+```
+Frontend   →  React · Next.js · TypeScript · TailwindCSS · Shadcn/UI · Chakra UI
+Mobile     →  React Native · Expo (iOS & Android stores)
+Backend    →  Node.js · NestJS · Fastify · GraphQL · APIs RESTful
+Database   →  PostgreSQL · MongoDB · Prisma · Redis
+DevOps     →  Docker · GitHub Actions · Vercel · CI/CD
+Extras     →  SOLID · Clean Architecture · Design Patterns · Scrum/Kanban
+```
+
+---
+
+## 🏢 Experiência
+
+### Frontend Engineer — [HeroSpark](https://herosparkapp.com) `fev/2025 → presente`
+> Plataforma de educação e vendas online — Curitiba, PR (Remoto)
+- Ciclo completo de release de apps mobile (iOS & Android) com React Native + Expo
+- Code reviews com padrões SOLID e boas práticas para o time
+- Padronização de ambientes com Docker, reduzindo inconsistências e acelerando onboarding
+- Contribuições em Vue.js e migração de sistemas legados
+
+`React` `React Native` `Expo` `Vue.js` `Docker` `TypeScript`
+
+---
+
+### Frontend Engineer — PlinTech `set/2023 → fev/2025`
+> Setor de entretenimento — Brasília, DF (Remoto)
+- Features em ReactJS e Next.js com integração a APIs de terceiros
+- Migração de projetos para TypeScript, reduzindo erros em tempo de execução
+- Desenvolvimento de APIs internas e serviços em Node.js + TypeScript
+
+`ReactJS` `Next.js` `Node.js` `TypeScript` `APIs RESTful`
+
+---
+
+### Desenvolvedor Junior — Imobpower `out/2021 → jul/2023`
+> Plataforma imobiliária — Remoto
+- Interfaces responsivas com ReactJS para plataforma imobiliária
+- Introduziu React Native e Node.js no stack da equipe
+
+`ReactJS` `React Native` `Node.js` `TypeScript`
+
+---
+
+## 🚀 Projetos Pessoais
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>💰 FinanceTrack</h3>
+      <p>Sistema de controle financeiro pessoal com cofrinhos virtuais, metas, múltiplas contas e gamificação.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Shadcn/UI</code> <code>Prisma</code> <code>Resend</code></p>
+      <a href="https://financetrack.jeffymesquita.dev">🔗 Live</a> · <a href="https://github.com/JeffyMesquita">📁 Repo</a>
+    </td>
+    <td width="50%">
+      <h3>🎁 Amigo Secreto</h3>
+      <p>Sorteador com links individuais por participante e estado serverless via Redis.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Redis</code> <code>TanStack Query</code> <code>Shadcn/UI</code></p>
+      <a href="https://amigosecreto.jeffymesquita.dev">🔗 Live</a> · <a href="https://github.com/JeffyMesquita">📁 Repo</a>
+    </td>
+  </tr>
+</table>
+
+> 👉 Mais projetos em [jeffymesquita.dev](https://jeffymesquita.dev)
+
+---
+
+## 🧠 Como trabalho
+
+| | |
+|---|---|
+| 🏗️ **Clean Architecture** | SOLID e Design Patterns no dia a dia — não teoria |
+| 🔍 **Code Review** | Conduzo e participo ativamente — qualidade é coletiva |
+| 📱 **End-to-End** | Da UI ao backend, do local ao deploy — incluindo stores mobile |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jeffymesquita&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00f5ff&icon_color=c026d3&text_color=e6edf3" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeffymesquita&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=e6edf3&langs_count=8" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jeffymesquita&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00f5ff&fire=c026d3&currStreakLabel=00f5ff" />
+</div>
+
+---
+
+## 🎓 Formação
+
+| Curso | Instituição | Período |
+|---|---|---|
+| Pós-graduação em Engenharia de Software | Faculdade Anhanguera | 2023 – 2024 |
+| Bacharelado em Sistemas de Informação | UNIFAFIBE | 2015 – 2018 |
+
+---
+
+## 📬 Contato
+
+<p>
+  <a href="https://jeffymesquita.dev"><img src="https://img.shields.io/badge/Portfólio-jeffymesquita.dev-00f5ff?style=flat-square&labelColor=0d1117&logo=vercel" /></a>
+  <a href="https://linkedin.com/in/jeffymesquita"><img src="https://img.shields.io/badge/LinkedIn-jeffymesquita-0077b5?style=flat-square&labelColor=0d1117&logo=linkedin" /></a>
+  <a href="mailto:je_2742@hotmail.com"><img src="https://img.shields.io/badge/Email-je__2742@hotmail.com-c026d3?style=flat-square&labelColor=0d1117&logo=microsoftoutlook" /></a>
+  <a href="https://wa.me/5517991305254"><img src="https://img.shields.io/badge/WhatsApp-(17)_9_9130--5254-25d366?style=flat-square&labelColor=0d1117&logo=whatsapp" /></a>
+  <a href="https://github.com/JeffyMesquita"><img src="https://img.shields.io/badge/GitHub-JeffyMesquita-e6edf3?style=flat-square&labelColor=0d1117&logo=github" /></a>
+</p>
+
+---
+
+<div align="center">
+  <img src="https://github.com/jeffymesquita/jeffymesquita/blob/output/github-contribution-grid-snake.svg" />
+  <br/><br/>
+  <img src="https://github-profile-trophy.vercel.app/?username=jeffymesquita&theme=darkhub&no-frame=true&row=1&column=6" />
+</div>
