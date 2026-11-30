@@ -207,8 +207,29 @@ $ cat ~/skills.rpg
   ─────────────────────────────────────────────
   🛡️ DEFESAS    SOLID · Clean Architecture · Code Review
   🎒 ITENS      Docker · GitHub Actions · Figma · Café
+  ✨ BUFFS      Orquestração de agentes de IA · CI/CD automatizado
   🎯 QUEST      modernizar o legado sem quebrar nada
 ```
+
+### 🐉 Bestiário
+
+| Inimigo | Ameaça | Status |
+|---|---|---|
+| 🐉 **Legado Delphi 7** | ★★★★☆ | ⚔️ em combate diário — ganhando |
+| 👻 **Bug que só existe em produção** | ★★★★★ | ✓ derrotado (com muito café) |
+| 🃏 **JavaScript sem tipos** | ★★★☆☆ | ✓ convertido ao lado TypeScript |
+| 🧟 **Dependência abandonada** | ★★★☆☆ | ✓ atualizada e seguida de teste |
+| ⏰ **Sexta-feira, 17h** | ★★★★★ | ✓ sobrevivido — streak de 5 anos |
+| 🌪️ **Scope creep** | ★★☆☆☆ | ✓ banido com backlog e specs |
+
+### 🏅 Conquistas desbloqueadas
+
+- 🏪 **"Nas duas lojas"** — apps publicados na App Store e no Google Play
+- ⚡ **"Ninguém percebeu"** — releases completas sem incidente em produção
+- 🧪 **"Type Safe"** — projetos migrados de JS puro para TypeScript
+- 🤖 **"Maestro de agentes"** — orquestra múltiplos agentes de IA no dia a dia de dev
+- 🏗️ **"Arquiteto de refúgio"** — Clean Architecture aplicada até em refatoração
+- 🕐 **"Veterano"** — 5 anos de código rodando de verdade, para gente de verdade
 
 ---
 
