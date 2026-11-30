@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/📍_Bebedouro,_SP-Brasil-00f5ff?style=flat-square&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/✓_Open_to-Remote-3fb950?style=flat-square&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/🎓_Eng._Software-2024-c026d3?style=flat-square&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/💼_HeroSpark-atual-58a6ff?style=flat-square&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/💼_Sys_House-atual-58a6ff?style=flat-square&labelColor=0d1117" />
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=jeffymesquita&color=00f5ff&style=flat-square&label=visitors" />
@@ -22,7 +22,7 @@ const jeferson = {
   role:      "Full Stack Developer",
   location:  "Bebedouro, SP · Brazil 🌍",
   stack:     ["React", "Next.js", "TypeScript", "Node.js", "React Native"],
-  currently: "Frontend Engineer @ HeroSpark",
+  currently: "Engenheiro de Software @ Sys House",
   education: "Pós-grad. Eng. Software · UNIFAFIBE SI",
   passion:   "Transformar ideias em produtos reais",
   available:  true,
@@ -37,9 +37,9 @@ const jeferson = {
 ```
 Frontend   →  React · Next.js · TypeScript · TailwindCSS · Shadcn/UI · Chakra UI
 Mobile     →  React Native · Expo (iOS & Android stores)
-Backend    →  Node.js · NestJS · Fastify · GraphQL · APIs RESTful
+Backend    →  Node.js · NestJS · Fastify · GraphQL · APIs RESTful · C# · Delphi
 Database   →  PostgreSQL · MongoDB · Prisma · Redis
-DevOps     →  Docker · GitHub Actions · Vercel · CI/CD
+DevOps     →  Docker · GitHub Actions · Vercel · Jest · CI/CD
 Extras     →  SOLID · Clean Architecture · Design Patterns · Scrum/Kanban
 ```
 
@@ -47,7 +47,17 @@ Extras     →  SOLID · Clean Architecture · Design Patterns · Scrum/Kanban
 
 ## 🏢 Experiência
 
-### Frontend Engineer — [HeroSpark](https://herosparkapp.com) `fev/2025 → presente`
+### Engenheiro de Software — Sys House `jan/2026 → presente`
+> Sistemas de gestão empresarial — Bebedouro, SP
+- Desenvolvimento e sustentação de sistemas de gestão empresarial em Delphi 7/10 e C#
+- Evolução de sistemas legados: novas funcionalidades e melhorias de performance
+- Análise de requisitos e suporte técnico especializado à estabilidade das soluções
+
+`Delphi` `C#` `Análise de Requisitos` `Sistemas Legados`
+
+---
+
+### Engenheiro de Software Júnior (Frontend) — [HeroSpark](https://herosparkapp.com) `fev/2025 → nov/2025`
 > Plataforma de educação e vendas online — Curitiba, PR (Remoto)
 - Ciclo completo de release de apps mobile (iOS & Android) com React Native + Expo
 - Code reviews com padrões SOLID e boas práticas para o time
