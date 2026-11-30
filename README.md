@@ -114,6 +114,21 @@ $ neofetch
 
 ---
 
+## 🗺️ A jornada
+
+```mermaid
+timeline
+    title A rota até aqui
+    2015 – 2018 : Bacharelado em SI — UNIFAFIBE
+    2021 – 2023 : Imobpower — React em produção
+    2023 – 2025 : PlinTech — Next.js no entretenimento
+    2024 : Pós-graduação em Eng. de Software
+    2025 : HeroSpark — mobile nas stores (iOS & Android)
+    2026 – hoje : Sys House — legados em Delphi/C# sobrevivendo ao futuro
+```
+
+---
+
 ### Desenvolvedor Junior — Imobpower `out/2021 → jul/2023`
 > Plataforma imobiliária — Remoto
 - Interfaces responsivas com ReactJS para plataforma imobiliária
@@ -153,6 +168,47 @@ $ neofetch
 | 🏗️ **Clean Architecture** | SOLID e Design Patterns no dia a dia — não teoria |
 | 🔍 **Code Review** | Conduzo e participo ativamente — qualidade é coletiva |
 | 📱 **End-to-End** | Da UI ao backend, do local ao deploy — incluindo stores mobile |
+
+---
+
+## 🎮 Modo hardcore
+
+<details>
+<summary><b>⚡ rodar <code>jeffy deploy --target=producao</code></b> (clique)</summary>
+
+```bash
+$ jeffy deploy --target=producao
+[⠿] compilando TypeScript ................ ok
+[⠿] SOLID aplicado nos code reviews ...... ok
+[⠿] build mobile (iOS & Android) ......... ok
+[⠿] push para main ....................... ok
+[⠿] GitHub Actions → fork de deploy ...... ok
+[⠿] Vercel → produção .................... ok
+──────────────────────────────────────────────
+✔ release concluída e ninguém percebeu nada
+   (é assim que um deploy bom se comporta)
+```
+
+</details>
+
+```bash
+$ cat ~/skills.rpg
+
+  ⚔️  CLASSE      Full Stack Developer
+  ─────────────────────────────────────────────
+  TypeScript    ███████████████░░░  lv 90
+  React         ███████████████░░░  lv 90
+  Next.js       ██████████████░░░░  lv 85
+  Node / NestJS ██████████████░░░░  lv 85
+  React Native  ████████████░░░░░░  lv 75
+  SQL           ████████████░░░░░░  lv 75
+  C# / Delphi   ███████████░░░░░░░  lv 70
+  DevOps        ███████████░░░░░░░  lv 70
+  ─────────────────────────────────────────────
+  🛡️ DEFESAS    SOLID · Clean Architecture · Code Review
+  🎒 ITENS      Docker · GitHub Actions · Figma · Café
+  🎯 QUEST      modernizar o legado sem quebrar nada
+```
 
 ---
 
