@@ -45,6 +45,42 @@ Extras     →  SOLID · Clean Architecture · Design Patterns · Scrum/Kanban
 
 ---
 
+## 🧰 Toolbox
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nestjs,nodejs,rn,postgres,mongodb,redis,docker,githubactions,git,figma,tailwind,cs" />
+  </a>
+</p>
+
+---
+
+## 🖥️ jeffy@bebedouro:~
+
+```bash
+$ neofetch
+       jeffy@dev
+       ─────────────────────────────────
+       OS        Windows
+       Editor    VS Code
+       Langs     TypeScript · C# · Delphi
+       Stack     React · Next.js · NestJS · React Native
+       Infra     Docker · GitHub Actions · Vercel
+       Agents    Orquestração multi-agente de IA no dia a dia
+       Uptime    5 anos entregando produto real
+       Coffee    ∞
+```
+
+---
+
+## 📍 Agora
+
+- 🏗️ **Sys House** — evoluindo sistemas de gestão empresarial (legado Delphi 7/10 + C#) com performance e novas features
+- 💰 **FinanceTrack** — controle financeiro pessoal com metas, cofrinhos e gamificação
+- 🤖 **Workflows com agentes de IA** — terminal, canvas e automação como parte da rotina de dev
+
+---
+
 ## 🏢 Experiência
 
 ### Engenheiro de Software — Sys House `jan/2026 → presente`
@@ -125,6 +161,10 @@ Extras     →  SOLID · Clean Architecture · Design Patterns · Scrum/Kanban
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=jeffymesquita&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00f5ff&icon_color=c026d3&text_color=e6edf3" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeffymesquita&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=e6edf3&langs_count=8" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jeffymesquita&theme=github-compact&hide_border=true&bg_color=0d1117&color=e6edf3&line=00f5ff&point=c026d3&area=true&area_color=00f5ff" />
 </div>
 
 <div align="center">
