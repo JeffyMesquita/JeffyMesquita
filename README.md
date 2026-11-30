@@ -49,7 +49,7 @@ Extras     →  SOLID · Clean Architecture · Design Patterns · Scrum/Kanban
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nestjs,nodejs,rn,postgres,mongodb,redis,docker,githubactions,git,figma,tailwind,cs" />
+    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nestjs,nodejs,postgres,mongodb,redis,prisma,docker,githubactions,git,figma,tailwind,cs" />
   </a>
 </p>
 
